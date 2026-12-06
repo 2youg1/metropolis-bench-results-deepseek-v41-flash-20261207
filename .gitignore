@@ -1,0 +1,22 @@
+# Supplied media — never track or publish
+Beautiful World (2021 Remastered).flac
+*.flac
+
+# Provided browser runtime
+LibreWolf/
+
+# Local test/preview artefacts
+.lwtest/
+.lw-profile*/
+.lw.stdout
+.lw.stderr
+.lw.log
+.moz.log*
+perf_*.html
+audiotest*.html
+*.png
+*.jpg
+
+# OS noise
+.DS_Store
+Thumbs.db
